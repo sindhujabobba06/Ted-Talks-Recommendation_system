@@ -1,5 +1,6 @@
 # Ted-Talks-Recommendation_system
 A content-based recommendation system that suggests relevant TED Talks based on free-text user queries using NLP and Machine Learning.
+<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/1fc2181a-4b73-459b-9b85-62d511a6944d" />
 # Libraries
 python - google colob
 Pandas & Numpy- data loading and manipulation
@@ -11,4 +12,4 @@ nltk-stopword filtering and text cleaning
 ## Future Improvements
 - Upgrade from keyword-based TF-IDF to semantic embeddings (e.g., Sentence Transformers) for better intent matching.
 - Wrap the recommender in a simple web UI using Streamlit.
-<img width="1920" height="1020" alt="image" src="https://github.com/user-attachments/assets/1fc2181a-4b73-459b-9b85-62d511a6944d" />
+
